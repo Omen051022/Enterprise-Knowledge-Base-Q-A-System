@@ -1,0 +1,26 @@
+INFO:     Started server process [26784]
+INFO:     Waiting for application startup.
+'[WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。' thrown while requesting HEAD https://huggingface.co/BAAI/bge-small-zh-v1.5/resolve/main/adapter_config.json
+Retrying in 1s [Retry 1/5].
+C:\Users\asus\OneDrive\Desktop\ai project\src\rag_agent\embeddings.py:68: RuntimeWarning: BGE embedding unavailable, fallback to LocalHashEmbedding: Cannot send a request, as the client has been closed.
+  warnings.warn(
+C:\Users\asus\OneDrive\Desktop\ai project\src\rag_agent\milvus_store.py:21: PyMilvusDeprecationWarning: `connections.connect` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  connections.connect(alias="default", **kwargs)
+C:\Users\asus\OneDrive\Desktop\ai project\src\rag_agent\milvus_store.py:26: PyMilvusDeprecationWarning: `utility.has_collection` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  if utility.has_collection(MILVUS_COLLECTION):
+C:\Users\asus\OneDrive\Desktop\ai project\src\rag_agent\milvus_store.py:36: PyMilvusDeprecationWarning: `Collection` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  col = Collection(name=MILVUS_COLLECTION, schema=schema)
+C:\Users\asus\OneDrive\Desktop\ai project\src\rag_agent\milvus_store.py:42: PyMilvusDeprecationWarning: `Collection.create_index` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  col.create_index(field_name="vector", index_params=index_params)
+C:\Users\asus\OneDrive\Desktop\ai project\src\rag_agent\milvus_store.py:43: PyMilvusDeprecationWarning: `Collection.load` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  col.load()#milvus数据加载到内存中才能搜索这一步必不可少
+C:\Users\asus\OneDrive\Desktop\ai project\src\rag_agent\milvus_store.py:62: PyMilvusDeprecationWarning: `Collection.search` is an ORM-style PyMilvus API and will be removed in PyMilvus 3.1. Use `MilvusClient` instead.
+  res = col.search(
+'[WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。' thrown while requesting HEAD https://huggingface.co/BAAI/bge-reranker-base/resolve/main/./modules.json
+Retrying in 1s [Retry 1/5].
+C:\Users\asus\OneDrive\Desktop\ai project\src\rag_agent\retrieval.py:85: RuntimeWarning: BGE reranker unavailable, fallback to LocalCrossEncoderReranker: Cannot send a request, as the client has been closed.
+  warnings.warn(
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8000): [winerror 10048] 通常每个套接字地址(协议/网络地址/端口)只允许使用一次。
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
